@@ -1,4 +1,4 @@
-Stack Higher collects data
+Stack Line collects data
 
 Statistical game mode selection data and game props usage data
 
